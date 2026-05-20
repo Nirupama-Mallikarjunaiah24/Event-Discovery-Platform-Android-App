@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Splash / Launcher theme -->
+    <style name="Theme.EventFinder.Launcher"
+        parent="android:Theme.NoTitleBar">
+        <item name="android:windowBackground">@drawable/splash_screen</item>
+    </style>
+
+    <!-- Main App Theme -->
+    <style name="Theme.EventFinder"
+        parent="android:Theme.NoTitleBar" />
+
+</resources>
